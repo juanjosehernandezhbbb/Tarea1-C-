@@ -1,0 +1,14 @@
+/home/user1/Tarea1/bin/Debug/net8.0/Tarea1
+/home/user1/Tarea1/bin/Debug/net8.0/Tarea1.deps.json
+/home/user1/Tarea1/bin/Debug/net8.0/Tarea1.runtimeconfig.json
+/home/user1/Tarea1/bin/Debug/net8.0/Tarea1.dll
+/home/user1/Tarea1/bin/Debug/net8.0/Tarea1.pdb
+/home/user1/Tarea1/obj/Debug/net8.0/Tarea1.GeneratedMSBuildEditorConfig.editorconfig
+/home/user1/Tarea1/obj/Debug/net8.0/Tarea1.AssemblyInfoInputs.cache
+/home/user1/Tarea1/obj/Debug/net8.0/Tarea1.AssemblyInfo.cs
+/home/user1/Tarea1/obj/Debug/net8.0/Tarea1.csproj.CoreCompileInputs.cache
+/home/user1/Tarea1/obj/Debug/net8.0/Tarea1.dll
+/home/user1/Tarea1/obj/Debug/net8.0/refint/Tarea1.dll
+/home/user1/Tarea1/obj/Debug/net8.0/Tarea1.pdb
+/home/user1/Tarea1/obj/Debug/net8.0/Tarea1.genruntimeconfig.cache
+/home/user1/Tarea1/obj/Debug/net8.0/ref/Tarea1.dll
